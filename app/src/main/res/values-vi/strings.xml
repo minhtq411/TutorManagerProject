@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Quản Lý Gia Sư</string>
+    <string name="nav_students">Học sinh</string>
+    <string name="nav_log_error">Ghi lỗi</string>
+    <string name="nav_review">Ôn tập</string>
+</resources>
