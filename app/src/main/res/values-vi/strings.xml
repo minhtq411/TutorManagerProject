@@ -3,4 +3,54 @@
     <string name="nav_students">Học sinh</string>
     <string name="nav_log_error">Ghi lỗi</string>
     <string name="nav_review">Ôn tập</string>
+
+    <!-- Student List -->
+    <string name="title_students">Học sinh</string>
+    <string name="subtitle_students">%1$d học sinh</string>
+    <string name="empty_students">Chưa có học sinh nào.</string>
+    <string name="student_grade_format">Điểm: %1$.1f</string>
+    <string name="student_due_count_format">%1$d cần ôn</string>
+    <string name="student_no_due">Đã hoàn thành</string>
+    <string name="student_no_subjects">Chưa có môn học</string>
+    <string name="action_log_error_for_student">Ghi lỗi</string>
+
+    <!-- Error Log -->
+    <string name="title_log_error">Ghi Lỗi Mới</string>
+    <string name="subtitle_log_error">Lưu lỗi sai để tự động lên lịch ôn tập ngắt quãng.</string>
+    <string name="label_student">Học sinh</string>
+    <string name="label_subject">Môn học</string>
+    <string name="label_topic">Chủ đề</string>
+    <string name="label_lesson_context">Ngữ cảnh bài học (tuỳ chọn)</string>
+    <string name="hint_lesson_context">VD: Chương 3, trang 42</string>
+    <string name="label_severity">Mức độ</string>
+    <string name="severity_low">Nhẹ</string>
+    <string name="severity_average">Trung bình</string>
+    <string name="severity_high">Cao</string>
+    <string name="label_error_note">Ghi chú lỗi sai</string>
+    <string name="hint_error_note">Mô tả lỗi học sinh hay mắc phải</string>
+    <string name="label_attachments">Hình ảnh (tạm thời)</string>
+    <string name="action_mistake_photo">Ảnh lỗi sai</string>
+    <string name="action_lesson_photo">Trang bài học</string>
+    <string name="msg_photo_coming_soon">Tính năng chụp và tải ảnh sẽ được tích hợp ở giai đoạn sau.</string>
+    <string name="action_save_mistake">Lưu Lỗi</string>
+    <string name="error_student_required">Vui lòng chọn học sinh</string>
+    <string name="error_topic_required">Vui lòng nhập chủ đề</string>
+    <string name="error_note_required">Vui lòng mô tả lỗi sai</string>
+    <string name="msg_mistake_saved">Đã lưu lỗi vào lịch ôn tập hôm nay.</string>
+    <string name="action_view_agenda">Xem lịch ôn</string>
+
+    <!-- Daily Review Agenda -->
+    <string name="title_review_agenda">Lịch Ôn Hôm Nay</string>
+    <string name="subtitle_review_count">%1$d lỗi cần ôn hôm nay</string>
+    <string name="empty_review_agenda">Bạn đã ôn xong tất cả hôm nay!</string>
+    <string name="due_today">Hôm nay</string>
+    <string name="overdue_days_format">Quá hạn %1$d ngày</string>
+    <string name="review_meta_format">%1$s · %2$s · %3$s</string>
+    <string name="review_srs_format">Lặp: %1$d · Độ dễ: %2$.2f · Chu kỳ: %3$d ngày</string>
+    <string name="rate_again">Quên</string>
+    <string name="rate_hard">Khó</string>
+    <string name="rate_good">Tốt</string>
+    <string name="rate_easy">Dễ</string>
+    <string name="msg_review_scheduled_tomorrow">Đã ôn — lần tiếp theo vào ngày mai.</string>
+    <string name="msg_review_scheduled_days">Đã ôn — lần tiếp theo sau %1$d ngày.</string>
 </resources>

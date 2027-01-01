@@ -3,6 +3,54 @@
     <string name="nav_students">Students</string>
     <string name="nav_log_error">Log Error</string>
     <string name="nav_review">Review</string>
-    <!-- TODO: Remove or change this placeholder text -->
-    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <!-- Student List -->
+    <string name="title_students">Students</string>
+    <string name="subtitle_students">%1$d students enrolled</string>
+    <string name="empty_students">No students yet.</string>
+    <string name="student_grade_format">Grade: %1$.1f</string>
+    <string name="student_due_count_format">%1$d due</string>
+    <string name="student_no_due">Up to date</string>
+    <string name="student_no_subjects">No subjects</string>
+    <string name="action_log_error_for_student">Log Error</string>
+
+    <!-- Error Log -->
+    <string name="title_log_error">Log Mistake</string>
+    <string name="subtitle_log_error">Record an error to schedule it for spaced-repetition review.</string>
+    <string name="label_student">Student</string>
+    <string name="label_subject">Subject</string>
+    <string name="label_topic">Topic</string>
+    <string name="label_lesson_context">Lesson Context (optional)</string>
+    <string name="hint_lesson_context">e.g., Chapter 3, p. 42</string>
+    <string name="label_severity">Severity</string>
+    <string name="severity_low">Low</string>
+    <string name="severity_average">Average</string>
+    <string name="severity_high">High</string>
+    <string name="label_error_note">Error Note</string>
+    <string name="hint_error_note">Describe what the student missed or misunderstood</string>
+    <string name="label_attachments">Photos (placeholder)</string>
+    <string name="action_mistake_photo">Mistake Photo</string>
+    <string name="action_lesson_photo">Lesson Page</string>
+    <string name="msg_photo_coming_soon">Camera capture &amp; upload will be wired in the next phase.</string>
+    <string name="action_save_mistake">Save Mistake</string>
+    <string name="error_student_required">Please select a student</string>
+    <string name="error_topic_required">Please enter a topic</string>
+    <string name="error_note_required">Please describe the error</string>
+    <string name="msg_mistake_saved">Mistake saved for today\'s review.</string>
+    <string name="action_view_agenda">View Agenda</string>
+
+    <!-- Daily Review Agenda -->
+    <string name="title_review_agenda">Daily Review Agenda</string>
+    <string name="subtitle_review_count">%1$d mistake(s) due today</string>
+    <string name="empty_review_agenda">All caught up for today!</string>
+    <string name="due_today">Due today</string>
+    <string name="overdue_days_format">Overdue %1$d day(s)</string>
+    <string name="review_meta_format">%1$s · %2$s · %3$s</string>
+    <string name="review_srs_format">Reps: %1$d · Ease: %2$.2f · Interval: %3$dd</string>
+    <string name="rate_again">Again</string>
+    <string name="rate_hard">Hard</string>
+    <string name="rate_good">Good</string>
+    <string name="rate_easy">Easy</string>
+    <string name="msg_review_scheduled_tomorrow">Reviewed — next review tomorrow.</string>
+    <string name="msg_review_scheduled_days">Reviewed — next review in %1$d days.</string>
 </resources>

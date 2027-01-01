@@ -2,4 +2,16 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <color name="severity_low_bg">#E6F4EA</color>
+    <color name="severity_low_text">#137333</color>
+    <color name="severity_avg_bg">#FEF7E0</color>
+    <color name="severity_avg_text">#B06000</color>
+    <color name="severity_high_bg">#FCE8E6</color>
+    <color name="severity_high_text">#C5221F</color>
+
+    <color name="due_badge_bg">#FCE8E6</color>
+    <color name="due_badge_text">#C5221F</color>
+    <color name="clear_badge_bg">#E6F4EA</color>
+    <color name="clear_badge_text">#137333</color>
 </resources>

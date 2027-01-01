@@ -8,4 +8,6 @@ public interface StudentRepository {
     List<Student> getAllStudents();
     Student getStudentById(String id);
     void addStudent(Student student);
+    void deleteStudent(Student student);
+    void updateStudent(Student student);
 }

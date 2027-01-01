@@ -17,6 +17,7 @@ import com.example.tutormanager.ui.StudentListFragment;
 public class MainActivity extends AppCompatActivity {
 
     private ActivityMainBinding binding;
+    private String pendingStudentId;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -52,5 +53,20 @@ public class MainActivity extends AppCompatActivity {
         if (savedInstanceState == null) {
             binding.bottomNav.setSelectedItemId(R.id.nav_students);
         }
+    }
+
+    public void openErrorLogForStudent(String studentId) {
+        pendingStudentId = studentId;
+        binding.bottomNav.setSelectedItemId(R.id.nav_log_error);
+    }
+
+    public String consumePreselectedStudentId() {
+        String id = pendingStudentId;
+        pendingStudentId = null;
+        return id;
+    }
+
+    public void openReviewAgenda() {
+        binding.bottomNav.setSelectedItemId(R.id.nav_review);
     }
 }
